@@ -1,0 +1,9 @@
+**Empire Remastered** is a modern reimagining of the classic DOS strategy game Empire. It keeps the core that made the original unforgettable: a vast map, readable unit icons, slow-burn territorial strategy, and the emotional weight of veteran units that survive against the odds. From there, it introduces subtle enhancements rather than noise, clean tile graphics instead of ASCII, mouse-driven controls, and a dedicated command panel that makes managing units and production smooth without ever overwhelming the player.
+
+You begin with a small foothold in a large and mostly unknown world. Every unit matters. Armies secure ground, tanks breach fronts, patrol boats guard coastlines, and long-range bombers execute pre-planned strike missions that require real foresight and protection. Fighter escorts and mid-air tankers make deep operations possible at a cost, while anti-air defenses and fog of war ensure you can never be certain what waits beyond your scouting range. Artillery demands careful positioning, submarines lurk along shipping lines, and spies move through enemy territory disguised as their own units until counter-intelligence exposes them.
+
+The pace remains thoughtful. Turns have weight. The map slowly reveals itself. Veterans emerge not because you ground XP, but because they _survived _decisions you still remember twenty turns later.
+
+This project is built in C# and WPF, with a clear separation between the deterministic strategy engine and the UI layer. Every rule is explicit, inspectable, and testable, to preserve the clarity that defined the original.
+
+This is a strategy game where nothing is disposable, information is precious, and the battlefield tells its own stories. The goal isn’t to make Empire “bigger,” but to make it as good as you remember it being.
